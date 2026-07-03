@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ai-kb
+  mvc:
+    async:
+      request-timeout: 600000
+  jackson:
+    default-property-inclusion: non_null
+
+openai:
+  api-key: ${OPENAI_API_KEY:}
+  base-url: https://api.openai.com
+  model: gpt-4o-mini
+  connect-timeout-seconds: 10
+  read-timeout-seconds: 120
+  temperature: 0.2
+
+logging:
+  level:
+    com.example.aikb: INFO
